@@ -1,0 +1,1815 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+    <head>
+        <title>Grace Profile : Plugin 2024.2.1-SNAPSHOT</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link rel="stylesheet" href="../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8" />
+        <link rel="stylesheet" href="../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8" />
+    <script type="text/javascript">
+function addJsClass(el) {
+    var classes = document.body.className.split(" ");
+    classes.push("js");
+    document.body.className = classes.join(" ");
+}
+    </script>
+
+    
+    </head>
+
+    <body class="body" onload="addJsClass();">
+        <div id="navigation">
+            <div class="navHeader">
+                
+                <span id="logo">
+                    <a href="https://graceframework.org" title="Go to Grace Framework Website">
+                        <img src="../img/grace.svg" alt="Grace Framework" />
+                    </a>
+                </span>
+                
+                <div class="docHeader">
+                    <h1 class="docTitle">Grace Profile : Plugin</h1>
+                    <h3 class="docSubTitle">A Grace profile to create plugin</h3>
+                    <span class="docVersion">2024.2.1-SNAPSHOT</span>
+                </div>
+            </div>
+            <div class="navLinks">
+                <ul>
+                    <li>
+                        <div id="nav-summary" onmouseover="toggleNavSummary(false)" onmouseout="toggleNavSummary(true)">
+                            <a href="../guide/index.html" class="button">Table of contents</a>
+                            <div id="nav-summary-childs" style="display:none;">
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#introduction"><strong>1</strong><span>Introduction</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#releases"><strong>2</strong><span>Release History</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#upgrade"><strong>3</strong><span>Upgrade</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#profileinfo"><strong>4</strong><span>Profile Info</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#support"><strong>5</strong><span>Support</span></a></div>
+                                
+                            </div>
+                        </div>
+                    </li>
+                    <li class="separator selected">
+                        <a id="ref-button" onclick="localToggle(); return false;" href="#">Quick Reference</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+
+        <table id="colset" cellpadding="0" cellspacing="0">
+            <tr>
+                <td id="col1">
+                    <div id="main" class="corner-all">
+
+                        <span id='toggle-col1' class="toggle">(<a href="#" onclick="localToggle(); return false;">Quick Reference</a>)</span>
+
+                        <div class="project">
+                            <h1>Grace Profile : Plugin</h1>
+                            <p><strong>Authors:</strong> Michael Yan</p>
+                            <p><strong>Version:</strong> 2024.2.1-SNAPSHOT</p>
+                            
+                        </div>
+
+                        
+                        <div id="table-of-content">
+                            <h2>Table of Contents</h2>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#introduction"><strong>1</strong><span>Introduction</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#releases"><strong>2</strong><span>Release History</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#2024.x"><strong>2.1</strong><span>What's new in 2024.x</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#2023.x"><strong>2.2</strong><span>What's new in 2023.x</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#upgrade"><strong>3</strong><span>Upgrade</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#profileinfo"><strong>4</strong><span>Profile Info</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#support"><strong>5</strong><span>Support</span></a></div>
+                            
+                            <div style="clear:both" ></div>
+                        </div>
+                        
+                        
+
+<h1 id="introduction"><a class="anchor" href="#introduction"></a>1 Introduction</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/introduction.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>Grace Profiles encapsulate project commands, templates, and plugins.</p>
+</div>
+<div class="paragraph">
+<p>To create an application using the <code>plugin</code> profile you can use the next command:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">$ grace create-plugin com.example.myplugin --profile=plugin</code></pre>
+</div>
+</div>
+
+
+<h1 id="releases"><a class="anchor" href="#releases"></a>2 Release History</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/releases.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>To make it easier for users to use and upgrade, Profile adopts a version policy consistent with the <a href="https://github.com/graceframework/grace-framework">Grace Framework</a>.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Profile Version</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Grace Version</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2024.2.x">2024.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2024.1.x">2024.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2024.0.x">2024.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.0.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2023.3.x">2023.3.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.3.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2023.2.x">2023.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2023.1.x">2023.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2023.0.x">2023.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.0.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2022.2.x">2022.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2022.1.x">2022.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/plugin/tree/2022.0.x">2022.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.0.x</p></td>
+</tr>
+</tbody>
+</table>
+
+
+<h2 id="2024.x"><a class="anchor" href="#2024.x"></a>2.1 What's new in 2024.x</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/releases/2024.x.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="sect2">
+<h3 id="_2024_2_1">2024.2.1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.2.1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.1</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update guides</p>
+</li>
+<li>
+<p>Update skeleton: change word 'project' to 'plugin' in README.md <a href="https://github.com/grace-profiles/plugin/issues/10">#105</a></p>
+</li>
+<li>
+<p>Update application.yml and logback-spring.xml for Dev Tools <a href="https://github.com/grace-profiles/plugin/issues/10">#104</a></p>
+</li>
+<li>
+<p>Delete extra <code>management.endpoints</code> in application.yml <a href="https://github.com/grace-profiles/plugin/issues/101">#101</a></p>
+</li>
+<li>
+<p>Update the description and urls in HELP.md <a href="https://github.com/grace-profiles/plugin/issues/99">#99</a></p>
+</li>
+<li>
+<p>Replace deprecated <code>buildDir</code> variable in build.gradle <a href="https://github.com/grace-profiles/plugin/issues/97">#97</a></p>
+</li>
+<li>
+<p>Update skeleton: upgrade to Gradle 8.14.8 <a href="https://github.com/grace-profiles/plugin/issues/92">#92</a></p>
+</li>
+<li>
+<p>Update skeleton: upgrade to Gradle 8.14.6 <a href="https://github.com/grace-profiles/plugin/issues/89">#89</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.2.0 <a href="https://github.com/grace-profiles/plugin/issues/95">#95</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.1 <a href="https://github.com/grace-profiles/plugin/issues/103">#103</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.8 <a href="https://github.com/grace-profiles/plugin/issues/91">#91</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.6 <a href="https://github.com/grace-profiles/plugin/issues/88">#88</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.1</p>
+</li>
+<li>
+<p>Next development version: 2024.2.1-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_2_0">2024.2.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.2.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.0</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Add HELP.md <a href="https://github.com/grace-profiles/plugin/issues/85">#85</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.2 <a href="https://github.com/grace-profiles/plugin/issues/83">#83</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.0 <a href="https://github.com/grace-profiles/plugin/issues/86">#86</a></p>
+</li>
+<li>
+<p>Upgrade Java version in sdkmanrc to 17.0.20-zulu <a href="https://github.com/grace-profiles/plugin/issues/84">#84</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_2_0_m1">2024.2.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.2.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.0-M1</p>
+</li>
+<li>
+<p>Update doc.properties - switch to 2024.2.x branch</p>
+</li>
+<li>
+<p>Move Base&#8217;s skeleton into the plugin&#8217;s own skeleton <a href="https://github.com/grace-profiles/plugin/issues/81">#81</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.1 <a href="https://github.com/grace-profiles/plugin/issues/80">#80</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/82">#82</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.0-M1</p>
+</li>
+<li>
+<p>Bump actions/checkout from 6 to 7</p>
+</li>
+<li>
+<p>Update GitHub workflows - Switch to '2024.2.x'</p>
+</li>
+<li>
+<p>Next development version: 2024.2.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0">2024.1.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.1.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0</p>
+</li>
+<li>
+<p>Update upgrade.adoc</p>
+</li>
+<li>
+<p>Skeleton: update GrailsPlugin.groovy <a href="https://github.com/grace-profiles/plugin/issues/78">#78</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-RC2 <a href="https://github.com/grace-profiles/plugin/issues/77">#77</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0 <a href="https://github.com/grace-profiles/plugin/issues/79">#79</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0_rc1">2024.1.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.1.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>⭐️ New Features</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Restructure directory structure <a href="https://github.com/grace-profiles/plugin/issues/76">#76</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0-RC1</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Update guide: upgrade.adoc</p>
+</li>
+<li>
+<p>Add .sdkmanrc with latest java version 17.0.19-zulu <a href="https://github.com/grace-profiles/plugin/issues/73">#73</a></p>
+</li>
+<li>
+<p>Upgrade Release Drafter Gradle Action to v7 <a href="https://github.com/grace-profiles/plugin/issues/72">#72</a></p>
+</li>
+<li>
+<p>Upgrade GitHub workflows: migrate java distribution from <code>adopt</code> to <code>zulu</code> <a href="https://github.com/grace-profiles/plugin/issues/71">#71</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-M3 <a href="https://github.com/grace-profiles/plugin/issues/70">#70</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/75">#75</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.5 <a href="https://github.com/grace-profiles/plugin/issues/74">#74</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0_m1">2024.1.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.1.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0-M1</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update doc.properties - switch to 2024.1.x branch</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/68">#68</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/69">#69</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0-M1</p>
+</li>
+<li>
+<p>Upgrade to actions/checkout@v6 <a href="https://github.com/grace-profiles/plugin/issues/65">#65</a></p>
+</li>
+<li>
+<p>Upgrade to actions/setup-java@v5 <a href="https://github.com/grace-profiles/plugin/issues/66">#66</a></p>
+</li>
+<li>
+<p>Upgrade to gradle/actions/setup-gradle@v5.0.2 <a href="https://github.com/grace-profiles/plugin/issues/67">#67</a></p>
+</li>
+<li>
+<p>Switch to '2024.1.x' Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2024.1.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0">2024.0.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.0.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Add release notes for 2024.0.0</p>
+</li>
+<li>
+<p>Code formatting for all commands <a href="https://github.com/grace-profiles/plugin/issues/63">#63</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/61">#61</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0 <a href="https://github.com/grace-profiles/plugin/issues/62">#62</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0_rc1">2024.0.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.0.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.0.0-RC1</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Update copyright in doc.properties</p>
+</li>
+<li>
+<p>Skeleton: move <code>Application.groovy</code> from <code>app/boot</code> to <code>src/main/groovy</code> <a href="https://github.com/grace-profiles/plugin/issues/59">#59</a></p>
+</li>
+<li>
+<p>Add Gradle task: 'docs' and depend on 'publishGuide'</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/58">#58</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/60">#60</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.4 <a href="https://github.com/grace-profiles/plugin/issues/54">#54</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0_m1">2024.0.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2024.0.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.0.0-M1</p>
+</li>
+<li>
+<p>Update template: mavenCentralPublishing</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Remove workaround for the generated POM</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Update guides</p>
+</li>
+<li>
+<p>Update doc.properties</p>
+</li>
+<li>
+<p>Add issue template</p>
+</li>
+<li>
+<p>Update profile.yml: migrate to the new coords of the dependecies</p>
+</li>
+<li>
+<p>Skeleton: move <code>Application.groovy</code> from <code>app\init</code> to <code>app\boot</code> <a href="https://github.com/grace-profiles/plugin/issues/56">#56</a></p>
+</li>
+<li>
+<p>Update README</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Update document links</p>
+</li>
+<li>
+<p>Update badge version of Grace</p>
+</li>
+<li>
+<p>Update supported versions</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Migrate to Central Portal OSSRH Staging API <a href="https://github.com/grace-profiles/plugin/issues/51">#51</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/53">#53</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/57">#57</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.3 <a href="https://github.com/grace-profiles/plugin/issues/55">#55</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0-M1</p>
+</li>
+<li>
+<p>Update GitHub workflows - Switch to 2024.0.x</p>
+</li>
+<li>
+<p>Next development version: 2024.0.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+
+
+<h2 id="2023.x"><a class="anchor" href="#2023.x"></a>2.2 What's new in 2023.x</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/releases/2023.x.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="sect2">
+<h3 id="_2023_3_0">2023.3.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.3.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>⭐️ New Features</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Setup github docs workflows</p>
+</li>
+<li>
+<p>Add documentation for <code>plugin</code> profile <a href="https://github.com/grace-profiles/plugin/issues/44">#44</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes</p>
+</li>
+<li>
+<p>Update documentation - Update profile info - Update reference for Commands and Features</p>
+</li>
+<li>
+<p>Update documentation - Update profile info</p>
+</li>
+<li>
+<p>Update documentation - Update profile info</p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0 <a href="https://github.com/grace-profiles/plugin/issues/41">#41</a></p>
+</li>
+<li>
+<p>Skeleton: Remove the empty folders in app <a href="https://github.com/grace-profiles/plugin/issues/49">#49</a></p>
+</li>
+<li>
+<p>Remove ref asset-pipeline-plugin.adoc See gh-46</p>
+</li>
+<li>
+<p>Add <code>@CompileStatic</code> to Application <a href="https://github.com/grace-profiles/plugin/issues/48">#48</a></p>
+</li>
+<li>
+<p>Remove extra blank line in maven-publish&#8217;s build.gradle <a href="https://github.com/grace-profiles/plugin/issues/47">#47</a></p>
+</li>
+<li>
+<p>Remove <code>asset-pipeline-plugin</code> feature instead of using the <code>asset-pipeline</code> of base profile <a href="https://github.com/grace-profiles/plugin/issues/46">#46</a></p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update documentation</p>
+</li>
+<li>
+<p>Update LICENSE</p>
+</li>
+<li>
+<p>Update README - Add document links</p>
+</li>
+<li>
+<p>Add LICENSE</p>
+</li>
+<li>
+<p>Update documentation - Update guide - Add Features</p>
+</li>
+<li>
+<p>Feature: Update to io.github.gradle-nexus:publish-plugin 2.0.0 <a href="https://github.com/grace-profiles/plugin/issues/45">#45</a></p>
+</li>
+<li>
+<p>Update github workflows - Upgrade to setup-gradle@v4</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-RC2 <a href="https://github.com/grace-profiles/plugin/issues/43">#43</a></p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.3.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/40">#40</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14 <a href="https://github.com/grace-profiles/plugin/issues/42">#42</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_rc1">2023.3.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.3.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/37">#37</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/38">#38</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.13 <a href="https://github.com/grace-profiles/plugin/issues/39">#39</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_m2">2023.3.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.3.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README Update badge versions of Grace</p>
+</li>
+<li>
+<p>Remove unused groovyVersion in gradle.properties <a href="https://github.com/grace-profiles/plugin/issues/36">#36</a></p>
+</li>
+<li>
+<p>Remove .gitignore in skeleton <a href="https://github.com/grace-profiles/plugin/issues/35">#35</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/33">#33</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/34">#34</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_m1">2023.3.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.3.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README Update supported versions</p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/32">#32</a></p>
+</li>
+<li>
+<p>Update github workflows Switch to 2023.3.x branch</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0 <a href="https://github.com/grace-profiles/plugin/issues/31">#31</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-M1</p>
+</li>
+<li>
+<p>Next development version: 2023.3.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0">2023.2.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.2.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update build scripts to avoid deprecation warnings with Gradle 8 <a href="https://github.com/grace-profiles/plugin/issues/30">#30</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/28">#28</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0 <a href="https://github.com/grace-profiles/plugin/issues/29">#29</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_rc1">2023.2.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.2.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update skeleton of <code>maven-publish</code> feature <a href="https://github.com/grace-profiles/plugin/issues/27">#27</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-M3 <a href="https://github.com/grace-profiles/plugin/issues/24">#24</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/26">#26</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.12 <a href="https://github.com/grace-profiles/plugin/issues/25">#25</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_m2">2023.2.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.2.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README Update badge of Grace to current version</p>
+</li>
+<li>
+<p>Update template: remove extra blank line <a href="https://github.com/grace-profiles/plugin/issues/22">#22</a></p>
+</li>
+<li>
+<p>Update skeleton: setting the grailsVersion designed for <code>2023.0.0</code> &gt; * <a href="https://github.com/grace-profiles/plugin/issues/21">#21</a></p>
+</li>
+<li>
+<p>Update skeleton: remove extra <code>bootJar.enable</code> setting <a href="https://github.com/grace-profiles/plugin/issues/20">#20</a></p>
+</li>
+<li>
+<p>Update skeleton: remove extra <code>.gitkeep</code> <a href="https://github.com/grace-profiles/plugin/issues/19">#19</a></p>
+</li>
+<li>
+<p>Update <code>maven-publish</code> feature: use <code>classesDirectory</code> property instead of deprecated <code>outputDir</code> <a href="https://github.com/grace-profiles/plugin/issues/18">#18</a></p>
+</li>
+<li>
+<p>Update <code>maven-publish</code> feature: remove unused Gradle m2 repository <a href="https://github.com/grace-profiles/plugin/issues/17">#17</a></p>
+</li>
+<li>
+<p>Update <code>asset-pipeline-plugin</code> feature: remove extra blank line <a href="https://github.com/grace-profiles/plugin/issues/16">#16</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/15">#15</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/23">#23</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_m1">2023.2.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.2.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Skeleton: replace all tokens <code>@grails.<strong>@</code> to <code>@grace.</strong></code> <a href="https://github.com/grace-profiles/plugin/issues/13">#13</a></p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/14">#14</a></p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.1.0 <a href="https://github.com/grace-profiles/plugin/issues/12">#12</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-M1</p>
+</li>
+<li>
+<p>Next development version: 2023.2.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0">2023.1.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.1.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update Badges</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/9">#9</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0 <a href="https://github.com/grace-profiles/plugin/issues/11">#11</a></p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.24 <a href="https://github.com/grace-profiles/plugin/issues/10">#10</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_rc1">2023.1.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.1.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Use <code>gradlePluginPortal()</code> <a href="https://github.com/grace-profiles/plugin/issues/7">#7</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M3 <a href="https://github.com/grace-profiles/plugin/issues/5">#5</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-RC1 <a href="https://github.com/grace-profiles/plugin/issues/8">#8</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle Nexus Publish Plugin 2.0.0 <a href="https://github.com/grace-profiles/plugin/issues/6">#6</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m3">2023.1.0-M3</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.1.0-M3">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/3">#3</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-M3 <a href="https://github.com/grace-profiles/plugin/issues/4">#4</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M3</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m2">2023.1.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.1.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M1 <a href="https://github.com/grace-profiles/plugin/issues/1">#1</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-M2 <a href="https://github.com/grace-profiles/plugin/issues/2">#2</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m1">2023.1.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.1.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update skeleton</p>
+</li>
+<li>
+<p>Update profile.yml</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Base profile 2023.1.0-M1</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.2</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.1</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.23</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M1</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2023.1.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_1">2023.0.1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.1</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.1</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0</p>
+</li>
+<li>
+<p>Next development version: 2023.0.1-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0">2023.0.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-RC2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_rc2">2023.0.0-RC2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-RC2">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-RC2</p>
+</li>
+<li>
+<p>Deprecate <code>publish-plugin</code> command</p>
+</li>
+<li>
+<p>Deprecate <code>package-plugin</code> command</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-RC2</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.22</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_rc1">2023.0.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-RC1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-RC1</p>
+</li>
+<li>
+<p>Update templates</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-RC1</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.21</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M7</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m4">2023.0.0-M4</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-M4">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M4</p>
+</li>
+<li>
+<p>Update feature <code>maven-publish</code></p>
+</li>
+<li>
+<p>Add artifact profile.yml</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M5</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.12</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M6</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m3">2023.0.0-M3</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-M3">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M3</p>
+</li>
+<li>
+<p>Remove unused install.yml</p>
+</li>
+<li>
+<p>Use Java version 17</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M4</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M5</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m2">2023.0.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-M2">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M2</p>
+</li>
+<li>
+<p>Update features</p>
+</li>
+<li>
+<p>Upgrade to Gradle Wrapper 7.6.4</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M3</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M4</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m1">2023.0.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/plugin/releases/tag/v2023.0.0-M1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M1</p>
+</li>
+<li>
+<p>Update feature: use publish-plugin gradle plugin to publish to Sonatype</p>
+</li>
+<li>
+<p>Update feature: fix asset-pipeline plugin id</p>
+</li>
+<li>
+<p>Update skeleton and templates</p>
+</li>
+<li>
+<p>Upgrade to Grace Asset Pipeline Plugin 6.0.0-M2</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M2</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.10</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M2</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2023.0.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+
+
+<h1 id="upgrade"><a class="anchor" href="#upgrade"></a>3 Upgrade</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/upgrade.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Currently, Grace framework does not provide a direct <code>upgrade</code> command, but it may offer this in the future.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>The simplest way is to create two different versions of a new plugin, and then compare the differences between the two versions using the <code>git-diff</code> command.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2024.2.1-SNAPSHOT
+$ grace -v
+$ grace create-plugin com.example.myplugin --profile=plugin --grace-version=2024.2.0
+$ cd myplugin
+$ git init && git add . && git commit -m "Generated by Grace 2024.2.0"
+$ cd ..
+$ grace create-plugin com.example.myplugin --profile=plugin --force
+$ cd myplugin
+$ git diff</code></pre>
+</div>
+</div>
+
+
+<h1 id="profileinfo"><a class="anchor" href="#profileinfo"></a>4 Profile Info</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/profileinfo.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>You can always get information about the provided command and available features executing
+<code>grace profile-info plugin</code></p>
+</div>
+<div class="paragraph">
+<p>You will see an output similar to:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">Profile: plugin
+Version: 2024.2.1-SNAPSHOT
+Extends: base
+Description: Profile for plugins designed to work across all profiles
+
+Provided Commands:
+----------------------------------------------------------------------------------------------------
+Name                           Description
+----------------------------------------------------------------------------------------------------
+about                          About your application's environment
+assemble                       Creates a JAR or WAR archive for production deployment
+bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
+clean                          Cleans a Grace application's compiled sources
+compile                        Compiles a Grace application
+console                        Runs the Grace interactive console
+create-command                 Creates an Application Command
+create-domain-class            Creates a Domain Class
+create-plugin                  Creates a Dynamic Plugin
+create-script                  Creates a Groovy Script
+create-unit-test               Creates a Unit Test
+dependency-report              Prints out the Grace application's dependencies [deprecated]
+package                        Packages a Grace application
+package-plugin                 Packages the plugin into a JAR file [deprecated]
+publish-plugin                 Publishes the plugin to the Maven Central repository [deprecated]
+run-app                        Runs a Grace application
+run-command                    Executes Grace commands
+run-script                     Executes Groovy scripts in a Grace context
+shell                          Runs the Grace interactive shell
+stats                          Prints statistics about the project
+stop-app                       Stops the running Grace application
+test-app                       Runs the applications tests
+
+Provided Features:
+----------------------------------------------------------------------------------------------------
+Name                           Required  Defaults  Description
+----------------------------------------------------------------------------------------------------
+asset-pipeline                                     Adds support for the Asset Pipeline to the Grace project
+async                                              Adds support for the Grace Async
+cache                                              Adds support for the Grace Cache abstraction
+database-migration                                 Adds support for Grace Database Migration Plugin
+events                                             Adds support for the Grace EventBus abstraction
+geb                                                Adds Apache Geb 8.0, Selenium WebDriver 4.x to run functional tests
+gsp                                                Adds support for GSP to the project
+hibernate                                          Adds GORM for Hibernate to the project
+maven-publish                              +       Publish plugin artifacts to Maven Central
+mongodb                                            Adds GORM for MonogoDB to the project
+rest                                               Adds support for JSON and Markup Views to the</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The above list includes all the commands and features from it&#8217;s parent profile.
+But if you want only show it&#8217;s own commands and features, you can execute <code>grace profile-info plugin --only</code>.</p>
+</div>
+<div class="paragraph">
+<p>You will see the output below:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">Profile: plugin
+Version: 2024.2.1-SNAPSHOT
+Extends: base
+Description: Profile for plugins designed to work across all profiles
+
+Provided Commands:
+----------------------------------------------------------------------------------------------------
+Name                           Description
+----------------------------------------------------------------------------------------------------
+package-plugin                 Packages the plugin into a JAR file [deprecated]
+publish-plugin                 Publishes the plugin to the Maven Central repository [deprecated]
+
+Provided Features:
+----------------------------------------------------------------------------------------------------
+Name                           Required  Defaults  Description
+----------------------------------------------------------------------------------------------------
+maven-publish                              +       Publish plugin artifacts to Maven Central</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Compared to the <code>plugin</code>, the <code>web-plugin</code> provides <code>asset-pipeline</code> and <code>gsp</code> in addition to <a href="../ref/Features/maven-publish.html"><code>maven-publish</code></a> by default.</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+The <a href="../ref/Commands/package-plugin.html"><code>package-plugin</code></a> and <a href="../ref/Commands/publish-plugin.html"><code>publish-plugin</code></a> have been deprecated.
+</td>
+</tr>
+</table>
+</div>
+
+
+<h1 id="support"><a class="anchor" href="#support"></a>5 Support</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/plugin/edit/2024.2.x/docs/guide/support.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>For support, please use the <a href="https://github.com/orgs/graceframework/discussions">Grace Discussions</a> or open an issue on
+<a href="https://github.com/grace-profiles/plugin/issues">Github</a></p>
+</div>
+
+                    </div>
+                </td>
+                <td id="col2">
+            <div class="local clearfix">
+                <div class="local-title">
+                    <a href="../guide/index.html" target="mainFrame">Quick Reference</a>
+                    <span class="toggle">(<a href="#" onclick="localToggle(); return false;">hide</a>)</span>
+                </div>
+                <div class="menu">
+                    
+                    <div class="menu-block"><h1 class="menu-title" onclick="toggleRef(this.parentNode.childNodes[1])">Commands</h1><div class="menu-sub">
+                        
+                        
+                        <div class="menu-item"><a href="../ref/Commands/package-plugin.html">package-plugin</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/publish-plugin.html">publish-plugin</a>
+                        </div>
+                        
+                        </div>
+                    </div>
+                    
+                    <div class="menu-block"><h1 class="menu-title" onclick="toggleRef(this.parentNode.childNodes[1])">Features</h1><div class="menu-sub">
+                        
+                        
+                        <div class="menu-item"><a href="../ref/Features/maven-publish.html">maven-publish</a>
+                        </div>
+                        
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </td>
+            </tr>
+        </table>
+
+        <div id="footer">
+            Copyright &copy; 2022-2026 Michael Yan and the original authors. The content is licensed under a Creative Commons Attribution 4.0 International (CC BY SA 4.0) license.
+            
+        </div>
+
+<script type="text/javascript" src="../js/docs.js"></script>
+
+    </body>
+</html>
