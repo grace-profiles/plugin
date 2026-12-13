@@ -8,13 +8,24 @@ skeleton:
     excludes:
         - app/i18n/*.properties
         - app/conf/spring/**
+    executable: ["**/gradlew*", "**/grailsw*"]
+    binaryExtensions: ["png", "gif", "jpg", "jpeg", "ico", "icns", "pdf", "zip", "jar", "class"]
 build:
+    repositories:
+        - "mavenCentral()"
+        - "gradlePluginPortal()"
     plugins:
+        - eclipse
+        - idea
         - org.graceframework.grace-plugin
     excludes:
         - org.graceframework.grace-core
 dependencies:
+    - scope: build
+      coords: "org.graceframework:grace-gradle-plugin:@grace.version@"
     - scope: compileOnly
       coords: "org.graceframework:grace-boot"
     - scope: compile
       coords: "org.graceframework:grace-boot-plugin"
+    - scope: testCompile
+      coords: "org.graceframework:grace-boot-test"
