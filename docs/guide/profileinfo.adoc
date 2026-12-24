@@ -7,6 +7,7 @@ You will see an output similar to:
 ----
 Profile: plugin
 Version: {version}
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for plugins designed to work across all profiles
 
@@ -16,7 +17,6 @@ Name                           Description
 ----------------------------------------------------------------------------------------------------
 about                          About your application's environment
 assemble                       Creates a JAR or WAR archive for production deployment
-bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
 clean                          Cleans a Grace application's compiled sources
 compile                        Compiles a Grace application
 console                        Runs the Grace interactive console
@@ -25,10 +25,7 @@ create-domain-class            Creates a Domain Class
 create-plugin                  Creates a Dynamic Plugin
 create-script                  Creates a Groovy Script
 create-unit-test               Creates a Unit Test
-dependency-report              Prints out the Grace application's dependencies [deprecated]
 package                        Packages a Grace application
-package-plugin                 Packages the plugin into a JAR file [deprecated]
-publish-plugin                 Publishes the plugin to the Maven Central repository [deprecated]
 run-app                        Runs a Grace application
 run-command                    Executes Grace commands
 run-script                     Executes Groovy scripts in a Grace context
@@ -51,7 +48,7 @@ gsp                                                Adds support for GSP to the p
 hibernate                                          Adds GORM for Hibernate to the project
 maven-publish                              +       Publish plugin artifacts to Maven Central
 mongodb                                            Adds GORM for MonogoDB to the project
-rest                                               Adds support for JSON and Markup Views to the 
+rest                                               Adds support for JSON and Markup Views to the project
 ----
 
 The above list includes all the commands and features from it's parent profile.
@@ -70,8 +67,6 @@ Provided Commands:
 ----------------------------------------------------------------------------------------------------
 Name                           Description
 ----------------------------------------------------------------------------------------------------
-package-plugin                 Packages the plugin into a JAR file [deprecated]
-publish-plugin                 Publishes the plugin to the Maven Central repository [deprecated]
 
 Provided Features:
 ----------------------------------------------------------------------------------------------------
@@ -81,5 +76,3 @@ maven-publish                              +       Publish plugin artifacts to M
 ----
 
 Compared to the `plugin`, the `web-plugin` provides `asset-pipeline` and `gsp` in addition to link:../ref/Features/maven-publish.html[`maven-publish`] by default.
-
-NOTE: The link:../ref/Commands/package-plugin.html[`package-plugin`] and link:../ref/Commands/publish-plugin.html[`publish-plugin`] have been deprecated.
