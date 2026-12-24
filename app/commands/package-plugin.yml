@@ -1,9 +1,0 @@
-description: Packages the plugin into a JAR file
-deprecated: true
-minArguments: 0
-usage: |
-  package-plugin
-steps:
-  - command: gradle
-    tasks:
-      - jar
