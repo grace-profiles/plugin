@@ -1,9 +1,11 @@
+grailsVersion: 2025.0.0-M1 > *
 description: Profile for plugins designed to work across all profiles
 features:
     defaults:
         - maven-publish
 repositories:
     - "mavenLocal()"
+    - "mavenCentral()"
 skeleton:
     excludes:
         - app/i18n/*.properties
